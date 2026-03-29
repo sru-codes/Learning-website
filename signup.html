@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+</head>
+<body>
+    <header>
+        <h1>Create your Account</h1>
+    </header>
+    <hr/>
+    <main>
+        <form action="/action.php">
+          <h3>Basic Information</h3>
+        
+          <br/>
+          <label for="name">Your Name :</label>
+          <br/>
+          <input type="text" id="name" class="name" placeholder="Enter Your Name">
+          <br/>
+          <label for="username">Username :</label>
+          <br/>
+          <input type="text" id="username" class="username" placeholder="Choose a username">
+          <br/>
+          <br/>
+          <label for="email">Email Adress :</label>
+          <br/>
+          <input type="email" id="email" class="email" placeholder="example@gmail.com">
+          <br/>
+          <br/>
+          <label for="phone">Phone Number</label>
+          <br/>
+          <input type="tel" id="phone" class="phone" placeholder="10 digit mobile number">
+          <br/>
+          <br/>
+          <h3>Set Password</h3>
+          <br/>
+          <label for="password">Password :</label>
+          <br/>
+          <input type="password" id="password" class="password" placeholder="Minimun 8 characters">
+          <br/>
+          <br/>
+          <label for="Confirm">Confirm Password :</label>
+          <br/>
+          <input type="password" id="Confirm" class="Confirm" placeholder="Confirmn Your Password">
+          <br/>
+          <br/>
+          <h3>Personal Details</h3>
+          <br/>
+          <label for="dob">Date of Birth :</label>
+          <br/>
+          <input type="date" id="dob" class="dob" max="2010-01-01">
+          <br/>
+          <br/>
+          <label>Gender :</label>
+          <br/>
+          <label for="female">Female</label>
+          <input type="radio" id="female" name="gender" value="female">
+           &nbsp;&nbsp;
+          <label for="male">Male</label>
+          <input type="radio" id="male" name="gender" value="male">
+           &nbsp;&nbsp;
+          <label for="other">Other</label>
+          <input type="radio" id="other" name="gender" value="other">
+          <br/>
+          <br/>
+          <label for="photo">Profile Photo :</label>
+          <br/>
+          <input type="file" id="photo" class="photo" accept="image/*">
+          <br/>
+          <br/>
+          <h3>Learning Preferences :</h3>
+          <br/>
+          <label>Topics you want to learn :</label>
+          <br/>
+          <label for="html">HTML</label>
+          <input type="checkbox" id="html" class="topics" value="html">
+           &nbsp;&nbsp;
+          <label for="css">CSS</label>
+          <input type="checkbox" id="css" class="topics" value="css">
+           &nbsp;&nbsp;
+          <label for="javascript">Javascript</label> 
+          <input type="checkbox" id="javascript" class="topics" value="javascript">
+           &nbsp;&nbsp; 
+          <label for="python">Python</label>  
+          <input type="checkbox" id="python" class="topics" value="python">
+           &nbsp;&nbsp;
+          <label for="java">Java</label>
+          <input type="checkbox" id="java" class="topics" value="java"> 
+          <br/>
+          <br/>
+          <label for="level">Your current level :</label>
+          <br/>
+          <select id="level" name="level">
+            <option value="" disabled selected>--Select your level--</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+          <br/>
+          <br/>
+          <label for="about">About Yourself :</label>
+          <br/>
+          <textarea id="about" class="about" rows="4" cols="40" placeholder="Tell us a little about yourself...."></textarea>
+          <br/>
+          <br/>
+          <h3>Final Step</h3>
+          <input type="checkbox" id="terms" class="terms" >
+          <label for="terms">I agree to the terms and conditions</label>
+          <br/>
+          <br/>
+          <input type="checkbox" id="newsletter" class="newsletter">
+          <label for="newslettter">Subscribe to newslettter( Optional )</label>
+          <br/>
+          <hr/>
+          <br/>
+          <button type="submit" >Create Account</button>
+           &nbsp;&nbsp;
+          <button type="reset" >Clear All</button> 
+       </form>
+    </main>
+    <footer>
+       <br/>
+       <hr/>
+       <p>Already have an account ?<a href="index.html">Go to Home</a></p>
+       <p>Watch Tutorials on <a href="videos.html">Videos page</a></p>
+    </footer>
+</body>
+</html>
